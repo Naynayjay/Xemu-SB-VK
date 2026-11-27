@@ -1,6 +1,13 @@
 name: Build for Windows
 
 on:
+  workflow_dispatch:
+    inputs:
+      pkg_version:
+        description: Build version
+        required: true
+        default: '0.7.0'
+        type: string
   workflow_call:
     inputs:
       pkg_version:
